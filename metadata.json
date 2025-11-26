@@ -1,0 +1,5 @@
+{
+  "name": "AI Insight Companion",
+  "description": "A secure portal to access powerful AI tools for analysis, summarization, and detection. The application features a robust authentication system and a user-friendly dashboard to launch external Streamlit applications.",
+  "requestFramePermissions": []
+}
